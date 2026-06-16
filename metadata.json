@@ -1,0 +1,6 @@
+{
+  "name": "Brain Blitz",
+  "description": "An addictive and beautiful grid-based memory trainer with easy, normal, and hard difficulties, and a local leaderboard to track your scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
